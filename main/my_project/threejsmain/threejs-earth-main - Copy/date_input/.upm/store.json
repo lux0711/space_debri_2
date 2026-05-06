@@ -1,0 +1,1 @@
+{"version":2,"languages":{"python-python3-poetry":{"specfileHash":"0a21957bdd2219025f69072fc1197a7a","lockfileHash":"d405e0a9935c59714cb4d6f11cdfc79a","guessedImports":["pandas","Flask","Flask-Cors","sgp4"],"guessedImportsHash":"8e8d9f1c6670f084a76a1a3fa7cb3c10"}}}

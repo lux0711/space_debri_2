@@ -1,0 +1,10 @@
+part 3 - input is satelites.json which is used to plot and view details on frontend
+
+The frontend of the Space Debris Visualization project is designed to provide an interactive and engaging experience for users. It utilizes HTML and CSS to create a visually appealing interface, displaying satellite details in a dynamic, user-friendly manner. A custom div element presents real-time satellite information, styled with a semi-transparent background for clarity. The integration of Three.js allows for a stunning 3D visualization of Earth, enhanced with textures and lighting effects, while OrbitControls facilitate smooth navigation of the scene. Overall, the frontend effectively combines aesthetic design with functional interactivity, making complex data easily accessible to users.
+
+pic - 1 : html code and how to setup a server to run js code
+pic - 2 : js code for latitude and longitude extraction and plotting
+pic - 3 : plot on the interactive earth model for selected date by user, and details shown on hover
+
+running it will lead to a webpage where 3d earth is loaded and debris are plotted around and can be clicked on and details can be viewed
+

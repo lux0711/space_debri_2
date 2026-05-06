@@ -1,0 +1,8 @@
+part 2 - input is newset.csv which is converted by script.js to a json file for easier readability by main program to plot easily, output is satelites.json stored in the same directory
+
+The provided script reads data from a CSV file containing satellite information and converts it into a structured JSON format for easier manipulation and usage in applications. Using the fs module to handle file system operations and the csv-parser package for CSV parsing, the script first defines the paths for the input CSV file and the output JSON file. It then reads the CSV file line by line, accumulating the results into an array. Once all data is collected, it formats the data into a more structured object, extracting relevant properties like OBJECT_ID, OBJECT_NAME, CENTER_NAME, COUNTRY_CODE, LAUNCH_DATE, and the satellite's position as an object containing latitude, longitude, and altitude. Finally, the formatted data is written to a JSON file, making it suitable for integration into applications that require satellite position information for visualization or analysis.
+
+pic - 1 : script code
+
+newset.csv will be converted to satelites.json
+

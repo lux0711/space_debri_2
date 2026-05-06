@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=Nabla&family=VT323&display=swap" rel="stylesheet">
+    <title>Space Debris Visualization</title>
+    <style>
+        body {
+            margin: 0;
+            overflow: hidden;
+        }
+        canvas {
+            display: block;
+        }
+
+        h1 {
+            font-family: "Silkscreen", sans-serif;
+            font-size: 36px; /* Adjust size as needed */
+            color: white;
+            margin-top: 20px; /* Space from top */
+            text-align: center;
+        }
+
+        #output {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            color: white;
+            background-color: rgba(0, 0, 0, 0.7);
+            padding: 15px;
+            border-radius: 5px;
+            font-family: 'Comic Sans MS', cursive, sans-serif; 
+            font-size: 14px;
+            max-width: 300px; 
+            word-wrap: break-word; 
+            z-index: 10;
+        }
+        #output h2 {
+            font-size: 24px; 
+            margin: 0; 
+            text-align: center;
+        }
+        .debris-name {
+            font-family: "Nabla", system-ui; /* Nabla font for satellite names */
+            font-size: 50px; /* Adjust size as needed */
+            color: white;
+        }
+
+        .attributes {
+            font-family: "VT323", monospace; /* VT323 font for attributes */
+            font-size: 25px; /* Adjust size as needed */
+            color: white;
+        }
+
+        #output p {
+            margin: 5px 0; 
+            font-size: 14px;
+        }
+    </style>
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://cdn.jsdelivr.net/npm/three@0.161/build/three.module.js",
+                "jsm/": "https://cdn.jsdelivr.net/npm/three@0.161/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <script type="module" src="index.js"></script>
+    <noscript>
+        <h2>JavaScript is required to run this application.</h2>
+    </noscript>
+</body>
+</html>

@@ -1,0 +1,10 @@
+part 1 - date input from user for calculating dynamic position of the debris using mathematical models mentioned below
+
+The Flask application processes TLE (Two-Line Element) data to compute satellite positions based on a specified date and fixed time (17:00:00). It utilizes the SGP4 (Simplified General Perturbations Model 4), a widely used model for predicting satellite orbits, to propagate TLE data and generate Cartesian coordinates (position vectors). The application reads cleaned TLE data from a CSV file using the pandas library and iterates through each satellite's TLE lines. The position vectors are converted into geodetic coordinates (latitude, longitude, and altitude) using mathematical transformations. This process enables the visualization of satellite positions on a 3D Earth model, facilitating space debris tracking and analysis.
+
+pic - 1 : flask code for the date input
+pic - 2 : code for mathematical code using date obtained from user
+pic - 3 : html front end for date selection
+pic - 4 : python script to randomly select 240 points from the 46000 values
+
+once date is selected, tle longitudes, latitudes and altitudes are calculated for the debris and saved in csv_reader file and new dataset will be called newset.csv

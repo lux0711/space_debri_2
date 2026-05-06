@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+/* Container */
+.container {
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  max-width: 380px;
+  width: 90%;
+  transition: all 0.3s ease;
+}
+
+.container:hover {
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Title */
+h1 {
+  font-size: 26px;
+  color: #3a3a3a;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-size: 16px;
+  color: #666;
+}
+
+/* Input Field */
+input[type="date"] {
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  transition: all 0.3s ease;
+  background-color: #fdfdfd;
+  color: #555;
+}
+
+input[type="date"]:focus {
+  border-color: #b5937a;
+  box-shadow: 0 0 8px rgba(181, 147, 122, 0.2);
+}
+
+/* Submit Button */
+button {
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #b5937a; /* Soft nude brown */
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+  background-color: #a17b5b;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+/* Loading Message */
+#loading {
+  margin-top: 20px;
+  font-size: 18px;
+  color: #b5937a;
+}
